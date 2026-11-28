@@ -1,0 +1,16 @@
+From: Billing Team <billing@vendor.example>
+To: Learner <learner@example.org>
+Reply-To: accounts@vendor-payments.example
+Return-Path: <forwarder@relay.example>
+Date: Fri, 27 Nov 2026 11:00:00 +0000
+Subject: Please confirm the updated bank details
+Message-ID: <training-003@vendor.example>
+X-Training-Sample: Synthetic; authentication results intentionally absent
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+
+TRAINING SAMPLE - no real payment details.
+We have changed the bank account for your next invoice.
+Please reply to confirm and we will send the updated details.
+Our usual contact is away this week.

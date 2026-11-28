@@ -1,0 +1,35 @@
+﻿{
+    "sample":  "case-001.eml",
+    "sha256":  "228c38af0193bd7f2b3b7f46698d87f4dc77694401c3dc1e46a112858e304833",
+    "analyzed_at_utc":  "2026-11-28T21:41:35.5503916Z",
+    "from":  [
+                 "Northstar IT \u003csecurity@northstar-support.example\u003e"
+             ],
+    "reply_to":  [
+                     "help@account-review.example"
+                 ],
+    "return_path":  [
+                        "\u003cbounce@northstar-support.example\u003e"
+                    ],
+    "subject":  [
+                    "Your Northstar account closes in 30 minutes"
+                ],
+    "received":  [
+
+                 ],
+    "authentication_results_claimed":  [
+                                           "training-gateway.example; spf=pass smtp.mailfrom=northstar-support.example; dkim=pass header.d=northstar-support.example; dmarc=pass header.from=northstar-support.example"
+                                       ],
+    "urls":  [
+                 {
+                     "url_defanged":  "hxxps://northstar-support[.]example/verify",
+                     "host_defanged":  "northstar-support[.]example"
+                 }
+             ],
+    "limitations":  [
+                        "No network requests or attachment execution.",
+                        "Authentication headers are unverified claims; no SPF, DKIM or DMARC verification is performed.",
+                        "Only ASCII text/plain 7bit emails are supported.",
+                        "No automated verdict. Review evidence in context."
+                    ]
+}

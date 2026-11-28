@@ -1,0 +1,5 @@
+case_id,type,value_defanged,classification,source
+case-001,domain,northstar-support[.]example,synthetic suspicious,sender and URL
+case-001,domain,account-review[.]example,synthetic suspicious,reply-to
+case-002,domain,northstar[.]example,synthetic expected,sender and URL
+case-003,domain,vendor-payments[.]example,synthetic unverified,reply-to

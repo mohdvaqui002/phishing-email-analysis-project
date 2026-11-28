@@ -1,0 +1,32 @@
+﻿{
+    "sample":  "case-003.eml",
+    "sha256":  "087ca56eb6babaaefd8514904d4e48745876a75f06db22d4ca60fc367b3404f8",
+    "analyzed_at_utc":  "2026-11-28T21:41:35.6759977Z",
+    "from":  [
+                 "Billing Team \u003cbilling@vendor.example\u003e"
+             ],
+    "reply_to":  [
+                     "accounts@vendor-payments.example"
+                 ],
+    "return_path":  [
+                        "\u003cforwarder@relay.example\u003e"
+                    ],
+    "subject":  [
+                    "Please confirm the updated bank details"
+                ],
+    "received":  [
+
+                 ],
+    "authentication_results_claimed":  [
+
+                                       ],
+    "urls":  [
+
+             ],
+    "limitations":  [
+                        "No network requests or attachment execution.",
+                        "Authentication headers are unverified claims; no SPF, DKIM or DMARC verification is performed.",
+                        "Only ASCII text/plain 7bit emails are supported.",
+                        "No automated verdict. Review evidence in context."
+                    ]
+}

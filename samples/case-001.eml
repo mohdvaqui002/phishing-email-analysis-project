@@ -1,0 +1,17 @@
+From: Northstar IT <security@northstar-support.example>
+To: Learner <learner@example.org>
+Reply-To: help@account-review.example
+Return-Path: <bounce@northstar-support.example>
+Date: Fri, 27 Nov 2026 09:00:00 +0000
+Subject: Your Northstar account closes in 30 minutes
+Message-ID: <training-001@northstar-support.example>
+X-Training-Sample: Synthetic; all authentication results are fabricated
+Authentication-Results: training-gateway.example; spf=pass smtp.mailfrom=northstar-support.example; dkim=pass header.d=northstar-support.example; dmarc=pass header.from=northstar-support.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+
+TRAINING SAMPLE - no real organization or live attack.
+Your Northstar account will close in 30 minutes.
+Enter your password at https://northstar-support.example/verify to keep access.
+Do not contact the service desk because this is an urgent automated process.
