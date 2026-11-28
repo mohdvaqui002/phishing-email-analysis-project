@@ -1,0 +1,38 @@
+name: Analyze training emails
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  analyze:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test analyzer
+        run: .\tests\Test-Analyzer.ps1
+      - name: Generate evidence
+        run: .\scripts\Run-Lab.ps1
+      - name: Upload investigation evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: phishing-analysis-results
+          path: |
+            cases/
+            indicators.csv
+            methodology.md
+          if-no-files-found: error
+          retention-days: 14

@@ -8,6 +8,16 @@ A beginner SOC portfolio project: preserve a sample, extract evidence offline, i
 
 Sample email -> SHA-256 and header extraction -> sender/content review -> indicator record -> verdict with confidence -> response recommendation
 
+## Run on GitHub (no local setup)
+
+1. Open the repository's Actions tab.
+2. Select **Analyze training emails**.
+3. Click **Run workflow**, choose **main**, then click **Run workflow** again.
+4. Open the new run. A green check means the tests, analysis and upload succeeded.
+5. Under **Artifacts**, download **phishing-analysis-results** for the generated evidence and reports. Artifacts are retained for 14 days.
+
+The workflow also runs on pushes and pull requests to main. It uses a GitHub-hosted Windows runner, requires no secrets and processes only the committed training samples. Results are downloadable artifacts; it does not commit generated evidence back to the repository. This is a batch analysis workflow, not a hosted website.
+
 ## Run on Windows
 
 Requires Windows PowerShell 5.1 or PowerShell 7; no Python, paid services or external modules.
